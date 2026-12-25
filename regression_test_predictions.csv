@@ -1,0 +1,13 @@
+sample_index,actual_target,predicted_target,model_used
+0,219.0,139.547558403796,Linear Regression
+1,70.0,179.51720835342792,Linear Regression
+2,202.0,134.03875571890111,Linear Regression
+3,230.0,291.4170292522084,Linear Regression
+4,111.0,123.78965872239603,Linear Regression
+5,84.0,92.17234650105033,Linear Regression
+6,242.0,258.23238898921295,Linear Regression
+7,272.0,181.33732057060715,Linear Regression
+8,94.0,90.22411310941453,Linear Regression
+9,96.0,108.63375858007916,Linear Regression
+10,94.0,94.13865743638843,Linear Regression
+11,252.0,168.43486357975485,Linear Regression

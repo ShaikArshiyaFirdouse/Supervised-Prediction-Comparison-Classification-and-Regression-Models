@@ -1,0 +1,4 @@
+model,validation_accuracy,selected_model,heldout_test_accuracy
+Logistic Regression,1.0,Logistic Regression,0.9722222222222222
+KNN (k=5),0.9722222222222222,Logistic Regression,
+SVM (RBF),0.9722222222222222,Logistic Regression,
